@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "32725491187",
+    "project_id": "imtihon7-599b9",
+    "storage_bucket": "imtihon7-599b9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:32725491187:android:a9db9ece87bf8825b7c686",
+        "android_client_info": {
+          "package_name": "com.abdullox.imtihon7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXu_7OGeMStolGiRv9ugixj6Wi7h8K_4o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
